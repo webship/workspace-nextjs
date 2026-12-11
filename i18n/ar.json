@@ -1,0 +1,12 @@
+{
+  "--install` from a sites folder (dev, test, sandboxes, demos), made with create-next-app:": "--install` من مجلد مواقع (dev، test، sandboxes، demos)، مُنشأ بـ create-next-app:",
+  "\"` its package manager,": "\"` مدير الحزم الخاص به،",
+  "\"` runs next in it, `--npm \"": "\"` يشغّل next فيه، و`--npm \"",
+  "` says what the app is; `--run \"": "` يبيّن ماهية التطبيق؛ و`--run \"",
+  "` sets up webship-js with the Next.js step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Next.js؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-nextjs-project.sh": "`bash cmd-nextjs-project.sh",
+  "`bash cmd-tools-nextjs-cli.sh": "`bash cmd-tools-nextjs-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "It runs in a container like every other project (DDEV project type generic, the app in site/, Node.js 24, served by the web container) at https://": "يعمل في حاوية مثل أي مشروع آخر (نوع مشروع DDEV هو generic، والتطبيق في site/، وNode.js 24، تخدمه حاوية الويب) على https://",
+  "Next.js": "Next.js"
+}
