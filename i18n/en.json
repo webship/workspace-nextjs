@@ -1,0 +1,11 @@
+[
+  "--install` from a sites folder (dev, test, sandboxes, demos), made with create-next-app:",
+  "\"` its package manager,",
+  "\"` runs next in it, `--npm \"",
+  "` says what the app is; `--run \"",
+  "` sets up webship-js with the Next.js step pack; `--run` runs the suite.",
+  "`bash cmd-nextjs-project.sh",
+  "`bash cmd-tools-nextjs-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "It runs in a container like every other project (DDEV project type generic, the app in site/, Node.js 24, served by the web container) at https://"
+]
