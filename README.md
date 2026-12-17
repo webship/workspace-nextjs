@@ -1,5 +1,9 @@
 # @webship.co/workspace-nextjs
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-nextjs) · [GitHub](https://github.com/webship/workspace-nextjs) · [Issues](https://github.com/webship/workspace-nextjs/issues) · [Releases](https://github.com/webship/workspace-nextjs/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/nextjs) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Next.js for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that
 makes a real Next.js app in a container with `create-next-app` — the app it makes with its defaults,
 or the finished app of the official Learn course on PostgreSQL — built for production and served,
@@ -16,7 +20,7 @@ It is made from the reference platform plugin, `@webship.co/workspace-wordpress`
 the way the Gatsby and Astro plugins run theirs: a generic container project whose web container
 serves the app.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -25,6 +29,8 @@ bash core/scripts/plugins.sh --activate nextjs --with-needs                     
 bash core/scripts/plugins.sh --install nextjs                                       # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure nextjs                                     # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require nextjs --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -93,6 +99,17 @@ only this:
 | Install | `wp core install` | For the Learn app: the course's own `/seed` route on the development server (the dashboard's start page is prerendered with its data), then `next build` and `next start` |
 | Accounts | WP-CLI | `scripts/node/nextjs-test-app.cts`, run by the app's Node.js with its own packages for the time of the call |
 | Users menu of the row | Reads the project type | Does not apply (the type is `generic`): `cmd-tools-nextjs-cli.sh <name> --add-users`, or `cmd-tools-add-users.sh <name> nextjs` |
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Next.js (the build makes them with its own tools).
+
+| User | Role in Next.js | What they can do |
+| --- | --- | --- |
+| `administrator` | (no roles) | Signs in, everything |
+| `editor` | (no roles) | Second account |
+
+Roles as Next.js documents them: https://nextjs.org/learn/dashboard-app/adding-authentication
 
 ## The commands
 
